@@ -1,13 +1,11 @@
-# exec idlerd \
-#  --timeout 400 "swaylock" \
-#  --timeout 900 "swaymsg 'output * power off'" \
-#  --timeout 1400 "systemctl sleep" \
-#  --resume "swaymsg 'output * power on'"
+exec idlerd \
+     --timeout 400 "swaylock" \
+     --timeout 900 "swaymsg 'output * power off'" \
+     --timeout 1400 "systemctl sleep" \
+     --resume "swaymsg 'output * power on'"
 
-# exec swaync
-exec noctalia
-exec neru launch
-exec udiskie
+exec swaync
+exec i3blocks
 
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway
 exec systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP

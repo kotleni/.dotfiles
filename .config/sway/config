@@ -5,7 +5,7 @@ set $down j
 set $up k
 set $right l
 set $term alacritty
-set $menu rofi -show drun
+set $menu fuzzel
 
 include input
 include autostart
