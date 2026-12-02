@@ -7,7 +7,6 @@ exec idlerd \
 exec swaync
 # exec i3blocks
 
-exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway
-# exec systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
-# exec /usr/lib/polkit-kde-authentication-agent-1
+exec dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway && sleep 0.5 && exec pipewire
+exec /usr/libexec/polkit-kde-authentication-agent-1
 
