@@ -24,6 +24,7 @@
 !/.config/fastfetch/
 !/.config/xkb/
 !/.config/fish/
+!/.config/mutt/
 
 !/.config/nvim/
 !/.config/emacs/

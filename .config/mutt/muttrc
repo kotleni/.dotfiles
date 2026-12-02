@@ -1,0 +1,13 @@
+set from = "yavarenikya@gmail.com"
+set realname = "Viktor Varenyk"
+
+set folder = "imaps://imap.gmail.com:993"
+set spoolfile = "+INBOX"
+set postponed = "+[Gmail]/Drafts"
+set record = "+[Gmail]/Sent Mail"
+set trash = "+[Gmail]/Trash"
+
+set imap_authenticators="oauthbearer:xoauth2"
+set imap_oauth_refresh_command="~/.kotleni/scripts/mutt_oauth2.py ~/.local/share/mutt-token"
+set smtp_authenticators=${imap_authenticators}
+set smtp_oauth_refresh_command=${imap_oauth_refresh_command}
