@@ -5,9 +5,9 @@ exec idlerd \
      --resume "swaymsg 'output * power on'"
 
 exec swaync
-exec i3blocks
+# exec i3blocks
 
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway
-exec systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
-exec /usr/lib/polkit-kde-authentication-agent-1
+# exec systemctl --user import-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP
+# exec /usr/lib/polkit-kde-authentication-agent-1
 
