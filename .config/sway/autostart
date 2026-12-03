@@ -9,4 +9,4 @@ exec swaync
 
 exec dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway && sleep 0.5 && exec pipewire
 exec /usr/libexec/polkit-kde-authentication-agent-1
-
+exec /usr/libexec/xdg-desktop-portal
