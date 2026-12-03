@@ -131,6 +131,16 @@
 
 (use-package zig-mode)
 
+(use-package java-ts-mode
+  :ensure nil
+  :mode ("\\.java\\'" . java-ts-mode)
+  :hook (java-ts-mode . eglot-ensure))
+
+(use-package kotlin-mode
+  :ensure t
+  :mode ("\\.kts?\\'" . kotlin-mode)
+  :hook (kotlin-mode . eglot-ensure))
+
 (use-package cmake-mode
   :ensure t
   :mode (("CMakeLists\\.txt\\'" . cmake-mode)
@@ -141,6 +151,10 @@
 (use-package dts-mode
   :ensure t
   :mode ("\\.dtsi?\\'" . dts-mode))
+
+(use-package smali-mode
+  :vc (:url "https://github.com/strazzere/Emacs-Smali" :rev :newest)
+  :mode "\\.smali\\'")
 
 (use-package dashboard
   :config

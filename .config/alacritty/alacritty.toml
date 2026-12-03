@@ -1,9 +1,9 @@
 [general]
 live_config_reload =  true
 ipc_socket = false
-import = [
-    "~/.config/alacritty/dark.theme"
-]
+#import = [
+#    "~/.config/alacritty/dark.theme"
+#]
 
 [window]
 opacity = 1.0
