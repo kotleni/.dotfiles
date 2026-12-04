@@ -4,9 +4,11 @@ exec idlerd \
      --timeout 1400 "systemctl sleep" \
      --resume "swaymsg 'output * power on'"
 
-exec swaync
+# exec swaync
 # exec i3blocks
 
-exec dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway && sleep 0.5 && exec pipewire
-exec /usr/libexec/polkit-kde-authentication-agent-1
+exec dbus-update-activation-environment WAYLAND_DISPLAY DISPLAY XDG_CURRENT_DESKTOP=sway
+exec pipewire
+
 exec /usr/libexec/xdg-desktop-portal
+exec /usr/libexec/polkit-kde-authentication-agent-1
