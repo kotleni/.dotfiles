@@ -7,5 +7,5 @@ bindsym $mod+Shift+q exec sh -c '\
   [ -n "$pid" ] && kill -9 "$pid"'
 
 bindsym $mod+p exec panium
-bindsym $mod+o exec grim -g "$(slurp)" - | wl-copy
+bindsym $mod+o exec grim -g "$(slurp)" - | wl-copy --type image/png
 
